@@ -1,0 +1,57 @@
+.todolist{
+    width: min(500px, 92%);
+    margin: 20px auto;
+}
+.itementry{
+    display: flex;
+    gap: 10px;
+}
+.itementry input{
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.todolist button{
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    background: blue;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.itemdisplay{
+    margin-top: 16px;
+    max-height: 65vh;
+    overflow-y: auto;
+}
+.item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    background: white;
+    color: black;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.item button{
+    background: crimson;
+}
+.taskbuttons{
+    display: flex;
+    gap: 8px;
+}
+.taskbuttons button:first-child{
+    background: green;
+}
+.taskbuttons .statusbtn{
+    background: darkorange;
+}
+.taskbuttons .editbtn{
+    background: green;
+}
